@@ -1,0 +1,100 @@
+<mxfile host="Electron" agent="ChatGPT">
+  <diagram id="simple-roadmap" name="Roadmap">
+    <mxGraphModel dx="2060" dy="1268" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=24;fontStyle=1;align=center;verticalAlign=middle;" value="High-level roadmap — депозиты и ставки" vertex="1">
+          <mxGeometry height="40" width="1750" x="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="timeline" parent="1" style="shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.08;rounded=0;fillColor=#f5f5f5;strokeColor=#999999;fontSize=16;fontStyle=1;" value="MVP: 6 месяцев" vertex="1">
+          <mxGeometry height="60" width="1750" x="250" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М1" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="250" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v1" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="250" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М2" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="541.6666666666667" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v2" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="541.6666666666667" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М3" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="833.3333333333334" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v3" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="833.3333333333334" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М4" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="1125" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="1125" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М5" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="1416.6666666666667" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="1416.6666666666667" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" parent="1" style="text;html=1;strokeColor=none;fillColor=none;fontSize=12;align=center;" value="М6" vertex="1">
+          <mxGeometry height="25" width="291.6666666666667" x="1708.3333333333333" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" parent="1" style="shape=line;html=1;strokeColor=#dddddd;" vertex="1">
+          <mxGeometry height="380" width="1" x="1708.3333333333333" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="label_deposits" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" value="Система 1 Депозиты" vertex="1">
+          <mxGeometry height="170" width="170" x="40" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_deposits" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=none;" vertex="1">
+          <mxGeometry height="170" width="1750" x="250" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;align=center;verticalAlign=middle;" value="1 — Согласовать процесс MVP и статусы заявки" vertex="1">
+          <mxGeometry height="55" width="360" x="280" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;align=center;verticalAlign=middle;" value="2 — Реализовать подачу заявки в интернет-банке и СМС" vertex="1">
+          <mxGeometry height="60" width="430" x="620" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;align=center;verticalAlign=middle;" value="3 — Очередь заявок и передача в АБС с ограничением нагрузки" vertex="1">
+          <mxGeometry height="60" width="470" x="1020" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;align=center;verticalAlign=middle;" value="4 — Подтверждение в АБС, уведомления и запуск MVP" vertex="1">
+          <mxGeometry height="60" width="430" x="1480" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ed34" edge="1" parent="1" source="d3" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#666666;" target="d4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label_rates" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" value="Система 2 Ставки" vertex="1">
+          <mxGeometry height="170" width="170" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="lane_rates" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=none;" vertex="1">
+          <mxGeometry height="170" width="1750" x="250" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=center;verticalAlign=middle;" value="1 — Согласовать модель ставок и ответственных" vertex="1">
+          <mxGeometry height="55" width="360" x="330" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=center;verticalAlign=middle;" value="2 — Вынести ставки из Экселя в управляемый источник" vertex="1">
+          <mxGeometry height="60" width="430" x="680" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="r3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=center;verticalAlign=middle;" value="3 — Дать доступ к ставкам сайту, интернет-банку и кол-центру" vertex="1">
+          <mxGeometry height="60" width="470" x="1090" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=center;verticalAlign=middle;" value="4 — Выгрузка файла ставок для партнёрского кол-центра" vertex="1">
+          <mxGeometry height="60" width="400" x="1510" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="er12" edge="1" parent="1" source="r1" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#666666;" target="r2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dep_rates_to_deposits" edge="1" parent="1" source="r2" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#999999;dashed=1;" target="d2" value="ставки нужны для показа">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dep_rates_to_deposits2" edge="1" parent="1" source="r3" style="endArrow=block;html=1;rounded=0;strokeWidth=2;strokeColor=#999999;dashed=1;" target="d4" value="ставки нужны для консультаций">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
